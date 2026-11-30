@@ -8,7 +8,7 @@ import type { Content, Locale, ResolvedContent, UiStrings } from '../data/site'
    işletim sistemi dili yok sayılır, yani site daima İngilizce açılır. */
 
 export const DICTIONARIES: Record<Locale, Content> = { en, tr }
-export const LOCALE_KEY = 'rewosama-locale'
+export const LOCALE_KEY = 'schweln-locale'
 export const DEFAULT_LOCALE: Locale = 'en'
 
 export type I18nValue = {

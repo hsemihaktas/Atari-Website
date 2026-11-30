@@ -1,12 +1,12 @@
 {
   "site": {
-    "name": "Rewosama",
-    "fullName": "Rewosama",
-    "handle": "rewosama",
+    "name": "Schweln",
+    "fullName": "Schweln",
+    "handle": "schweln",
     "title": "Tasarımcı & Geliştirici",
     "city": "İstanbul",
     "location": "İstanbul, Türkiye",
-    "email": "hey@rewosama.com",
+    "email": "hey@schweln.com",
     "socials": [
       {
         "label": "GitHub",
@@ -306,7 +306,7 @@
       "contact": "İletişim"
     },
     "home": {
-      "headline": "**Rewosama**, İstanbul’da tasarımı ve kodu aynı **kasette** topluyorum.",
+      "headline": "**Schweln**, İstanbul’da tasarımı ve kodu aynı **kasette** topluyorum.",
       "ctaPrimary": "Seçili işler",
       "ctaSecondary": "İletişim",
       "availability": "Yeni projelere açık",

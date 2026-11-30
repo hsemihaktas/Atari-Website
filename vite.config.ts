@@ -33,7 +33,7 @@ function absoluteOgUrls(): Plugin {
     process.env.SITE_URL ??
       process.env.VERCEL_PROJECT_PRODUCTION_URL ??
       process.env.VERCEL_URL ??
-      'https://rewosama.vercel.app',
+      'https://schweln.vercel.app',
   )
 
   return {

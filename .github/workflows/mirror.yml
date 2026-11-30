@@ -21,11 +21,11 @@ jobs:
             -i -e "info.hsemihaktas@gmail.com" -e "Hasan Semih Aktaş" -e "Hasan Semih Aktas" -e "Semih Aktaş" -e "Semih Aktas" -e "hsemihaktas" . 2>/dev/null \
             | xargs -r sed -i \
               -e 's/info.hsemihaktas@gmail\.com/rewound1201@gmail.com/gI' \
-              -e 's/Hasan Semih Aktaş/Rewosama/gI' \
-              -e 's/Hasan Semih Aktas/Rewosama/gI' \
-              -e 's/Semih Aktaş/Rewosama/gI' \
-              -e 's/Semih Aktas/Rewosama/gI' \
-              -e 's/hsemihaktas/Rewosama/gI' || true
+              -e 's/Hasan Semih Aktaş/Schweln/gI' \
+              -e 's/Hasan Semih Aktas/Schweln/gI' \
+              -e 's/Semih Aktaş/Schweln/gI' \
+              -e 's/Semih Aktas/Schweln/gI' \
+              -e 's/hsemihaktas/Schweln/gI' || true
 
           # CI badge satırlarını kaldır (showcase repo kendi CI'ına sahip değil)
           sed -i '/actions\/workflows\/ci\.yml\/badge\.svg/d' README.md || true

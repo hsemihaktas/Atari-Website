@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 
 export type Theme = 'light' | 'dark'
 
-const KEY = 'rewosama-theme'
+const KEY = 'schweln-theme'
 const EVENT = 'themechange'
 
 export function currentTheme(): Theme {

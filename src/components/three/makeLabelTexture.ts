@@ -216,7 +216,7 @@ function drawLabel(
   ctx.font = `500 20px ${MONO}`
   ctx.fillStyle = 'rgba(18,16,20,0.5)'
   ctx.textAlign = 'left'
-  ctx.fillText(`© ${p.years.slice(-4)} REWOSAMA INC.`, m + 46, baseY + 44)
+  ctx.fillText(`© ${p.years.slice(-4)} SCHWELN INC.`, m + 46, baseY + 44)
   ctx.textAlign = 'right'
   ctx.fillText('MADE IN TÜRKİYE', W - m - 46, baseY + 44)
 

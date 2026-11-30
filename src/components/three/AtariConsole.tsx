@@ -44,7 +44,7 @@ function makeFrontTexture() {
   ctx.textAlign = 'left'
   ctx.fillStyle = '#e9e9ee'
   ctx.font = '700 104px "Instrument Sans Variable", Inter, system-ui, sans-serif'
-  ctx.fillText('REWOSAMA', 150, 178)
+  ctx.fillText('SCHWELN', 150, 178)
 
   ctx.font = '500 30px "Geist Mono Variable", ui-monospace, monospace'
   ctx.fillStyle = 'rgba(233,233,238,0.42)'

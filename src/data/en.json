@@ -1,12 +1,12 @@
 {
   "site": {
-    "name": "Rewosama",
-    "fullName": "Rewosama",
-    "handle": "rewosama",
+    "name": "Schweln",
+    "fullName": "Schweln",
+    "handle": "schweln",
     "title": "Designer & Developer",
     "city": "Istanbul",
     "location": "Istanbul, Türkiye",
-    "email": "hey@rewosama.com",
+    "email": "hey@schweln.com",
     "socials": [
       {
         "label": "GitHub",
@@ -306,7 +306,7 @@
       "contact": "Contact"
     },
     "home": {
-      "headline": "**Rewosama** — from **Istanbul**, I keep design and code together in one **cartridge**.",
+      "headline": "**Schweln** — from **Istanbul**, I keep design and code together in one **cartridge**.",
       "ctaPrimary": "Selected work",
       "ctaSecondary": "Contact",
       "availability": "Open to new projects",

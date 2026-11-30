@@ -1,6 +1,6 @@
-# Rewosama — kişisel site
+# Schweln — kişisel site
 
-**Demo:** [rewosama.vercel.app](https://rewosama.vercel.app/)
+**Demo:** [schweln.vercel.app](https://schweln.vercel.app/)
 
 Vite + React + TypeScript + Tailwind v4 + Three.js.
 
@@ -28,7 +28,7 @@ src/data/tr.json   Türkçe
 ```
 
 Varsayılan dil **İngilizce**. İlk girişte işletim sistemi dili yok sayılır,
-yani site daima İngilizce açılır. Seçim `localStorage`'da `rewosama-locale`
+yani site daima İngilizce açılır. Seçim `localStorage`'da `schweln-locale`
 anahtarıyla tutulur ve navbar'daki `EN` / `TR` düğmesiyle değiştirilir.
 
 ### Neler çevrildi
@@ -54,7 +54,7 @@ değiştirmek için JSON'u düzenlemek yeterli, koda dokunmana gerek yok.
   böylece iki dilde de cümle yapısı bozulmadan doğal görünür:
 
   ```jsonc
-  "headline": "**Rewosama** — from **Istanbul**, I keep design and code together in one **cartridge**."
+  "headline": "**Schweln** — from **Istanbul**, I keep design and code together in one **cartridge**."
   ```
 
 ### Kodda kullanım
@@ -188,7 +188,7 @@ stiller yok:
 ## Tema
 
 Aydınlık ve karanlık tema destekleniyor. Nav'daki düğmeyle değiştiriliyor,
-tercih `localStorage`'da `rewosama-theme` anahtarıyla tutuluyor. İlk girişte
+tercih `localStorage`'da `schweln-theme` anahtarıyla tutuluyor. İlk girişte
 işletim sistemindeki tercih kullanılıyor.
 
 - Tema `<html>` üzerine `.dark` sınıfı olarak uygulanıyor, renkler CSS
